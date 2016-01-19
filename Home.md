@@ -22,7 +22,7 @@ the item could be purchased at
 
 more video tutorial and demo could watch at 
 [https://www.youtube.com/playlist?list=PLkvu6TsdkQFoXUIVTa7cfhMmow_DUehXU](https://www.youtube.com/playlist?list=PLkvu6TsdkQFoXUIVTa7cfhMmow_DUehXU)
-![](https://www.youtube.com/playlist?list=PLkvu6TsdkQFoXUIVTa7cfhMmow_DUehXU)
+
 
 source code could be download from 
 [https://github.com/powenko/iFrogLab_F60_UART](https://github.com/powenko/iFrogLab_F60_UART)
