@@ -1,9 +1,3 @@
-Welcome to the iFrogLab_F60_UART wiki!
-![](http://www.powenko.com/shop/wp-content/uploads/2014/11/2014-11-09-20.02.00.jpg)
-This is the official sample code for the project iFrogLab F-60. For detailed device information, please link to http://www.ifroglab.com.  The hardware is available on amazon.com for purchase at this link.  
-
-The following are some links to my youtube videos on how to use this hardware.
-
 
 Welcome to the [iFrogLab_F60_UART](http://www.ifroglab.com) wiki!
 ![](http://www.powenko.com/shop/wp-content/uploads/2014/11/2014-11-09-20.02.00.jpg)
@@ -84,4 +78,8 @@ Linux with BlueZ 5.1 with built-in Bluetooth 4.0 or USB dongle
 
 
 ![ikFrogLab With Raspberry Pi](http://www.powenko.com/shop/wp-content/uploads/2014/11/2014-11-02-08.55.21-300x224.jpg)
+
+![iFrogLab F-60 With Android Device](http://www.ifroglab.com/wp-content/uploads/2015/03/Screen-Shot-2015-03-03-at-2.02.17-PM-750x499.jpg)
+
+![iFrogLab F-60 Send and receive the message from Android smart Phone.](http://www.ifroglab.com/wp-content/uploads/2015/02/Screen-Shot-2015-02-18-at-2.31.56-PM.jpg)
 
