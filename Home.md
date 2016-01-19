@@ -28,6 +28,8 @@ source code could be download from
 [https://github.com/powenko/iFrogLab_F60_UART](https://github.com/powenko/iFrogLab_F60_UART)
 
 
+
+
 ===========================================================================
 DESCRIPTION:
 
@@ -77,9 +79,9 @@ Linux with BlueZ 5.1 with built-in Bluetooth 4.0 or USB dongle
 
 
 
+![iFrogLab F-60 With Arduino](http://www.powenko.com/shop/wp-content/uploads/2014/11/2014-11-02-08.58.52-HDR-300x220.jpg)
 
 
 
-
-
+![ikFrogLab With Raspberry Pi](http://www.powenko.com/shop/wp-content/uploads/2014/11/2014-11-02-08.55.21-300x224.jpg)
 
